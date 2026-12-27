@@ -1,0 +1,1 @@
+Read docs/DEVELOPMENT_STATUS.md before edits. Keep UI in Compose, state in ScanModel, persistence in Draft and transforms in Imaging and Geometry. Preserve full originals. Never add network permissions, telemetry or sensitive logs. Use JDK 17 and ./gradlew testDebugUnitTest lintDebug assembleDebug. Run connectedDebugAndroidTest with hardware. Update status with actual results.

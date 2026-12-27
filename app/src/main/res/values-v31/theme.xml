@@ -1,0 +1,8 @@
+<resources>
+    <style name="AronEyes" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ae_midnight</item>
+        <item name="android:windowSplashScreenBackground">@color/ae_midnight</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/aroneyes_mono</item>
+        <item name="android:colorAccent">@color/ae_cyan</item>
+    </style>
+</resources>

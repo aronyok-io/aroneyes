@@ -1,0 +1,1 @@
+Use JDK 17 and the wrapper commands in README. Keep changes small, add regression tests and report device coverage. For dependency changes review provenance and licences before updating SHA-256 verification metadata. Never submit real documents, signing keys or credentials.
