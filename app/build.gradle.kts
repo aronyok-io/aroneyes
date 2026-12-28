@@ -51,7 +51,7 @@ android {
 }
 kotlin { jvmToolchain(17) }
 dependencies {
-    implementation("androidx.room:room-runtime:2.7.1")
+    implementation("androidx.room:room-runtime:2.8.5")
     ksp("androidx.room:room-compiler:2.7.1")
     implementation("cz.adaptech.tesseract4android:tesseract4android:4.9.0")
     implementation(platform("androidx.compose:compose-bom:2025.04.01"))
